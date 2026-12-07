@@ -1,0 +1,827 @@
+# note header images (見出し画像, 1280×670) for note.com/ragdeveloper (灯): 80 fantasy paintings
+# made with ChatGPT from note-covers-akari/prompts.md (2026-12-07). The originals (1672×941 PNG,
+# named by ChatGPT; `original` below) stay on your computer in note-covers-akari/ (not in git);
+# these are center-cropped copies.
+#
+# scripts/crosspost.mjs gives each new note post an image: first the ones used least so far (so
+# all 80 are used before any repeats), and among those the one whose keywords best match the
+# article (a keyword equal to one of its topics counts 3, one in its title 2). Your own
+# notes/<slug>.png or .jpg always wins.
+
+- id: akari-01
+  theme: 副業の始め方
+  original: "Doorway to a Floating City-9.png"
+  y: 0.5
+  keywords:
+    - "副業"
+    - "始め方"
+    - "はじめて"
+    - "第一歩"
+    - "始める"
+
+- id: akari-02
+  theme: AIで副業
+  original: "Starlit Workshop on a Floating Island-5.png"
+  y: 0.5
+  keywords:
+    - "ai"
+    - "副業"
+    - "生成ai"
+    - "活用"
+
+- id: akari-03
+  theme: ChatGPT
+  original: "Floating Crystal Oracle Above Ancient Desk-11.png"
+  y: 0.5
+  keywords:
+    - "chatgpt"
+    - "openai"
+    - "gpt"
+
+- id: akari-04
+  theme: Claude
+  original: "Amber Lantern in the Floating Library-4.png"
+  y: 0.5
+  keywords:
+    - "claude"
+    - "anthropic"
+    - "claude code"
+
+- id: akari-05
+  theme: Gemini
+  original: "Twin Stars, One Light Bridge-12.png"
+  y: 0.5
+  keywords:
+    - "gemini"
+    - "google"
+    - "gems"
+
+- id: akari-06
+  theme: プロンプト
+  original: "Quill of Light, Stairway to Stars-10.png"
+  y: 0.5
+  keywords:
+    - "プロンプト"
+    - "prompt"
+    - "指示"
+    - "書き方"
+
+- id: akari-07
+  theme: 文章・ライティング
+  original: "Enchanted Quill and Paper Birds-28.png"
+  y: 0.5
+  keywords:
+    - "ライティング"
+    - "文章"
+    - "執筆"
+    - "writing"
+    - "記事"
+
+- id: akari-08
+  theme: ブログ・note発信
+  original: "Treehouse of Drifting Light-13.png"
+  y: 0.5
+  keywords:
+    - "ブログ"
+    - "note"
+    - "発信"
+    - "投稿"
+
+- id: akari-09
+  theme: SNS発信
+  original: "Lanterns Over the Sleeping Valley-21.png"
+  y: 0.5
+  keywords:
+    - "sns"
+    - "x"
+    - "instagram"
+    - "threads"
+    - "フォロワー"
+
+- id: akari-10
+  theme: 画像生成
+  original: "The Enchanted Easel’s Living Waterfall-1.png"
+  y: 0.5
+  keywords:
+    - "画像生成"
+    - "画像"
+    - "midjourney"
+    - "image"
+    - "イラスト"
+
+- id: akari-11
+  theme: デザイン
+  original: "Shaping a crystal constellation-7.png"
+  y: 0.5
+  keywords:
+    - "デザイン"
+    - "canva"
+    - "design"
+    - "バナー"
+
+- id: akari-12
+  theme: 動画
+  original: "Brass projector casting dreams on a waterfall-3.png"
+  y: 0.5
+  keywords:
+    - "動画"
+    - "youtube"
+    - "video"
+    - "編集"
+
+- id: akari-13
+  theme: 音声・ポッドキャスト
+  original: "Moonlit seashell symphony-22.png"
+  y: 0.5
+  keywords:
+    - "音声"
+    - "ポッドキャスト"
+    - "podcast"
+    - "ラジオ"
+
+- id: akari-14
+  theme: 翻訳・英語
+  original: "Bridge of light between floating isles-2.png"
+  y: 0.5
+  keywords:
+    - "翻訳"
+    - "英語"
+    - "translation"
+    - "海外"
+
+- id: akari-15
+  theme: プログラミング副業
+  original: "Wizard's Tower of Living Light-8.png"
+  y: 0.5
+  keywords:
+    - "プログラミング"
+    - "コード"
+    - "programming"
+    - "エンジニア"
+
+- id: akari-16
+  theme: ノーコード
+  original: "Glowing Blocks Build a Castle-6.png"
+  y: 0.5
+  keywords:
+    - "ノーコード"
+    - "nocode"
+    - "zapier"
+    - "make"
+    - "ローコード"
+
+- id: akari-17
+  theme: 自動化
+  original: "Clockwork Birds in a Glowing Garden-15.png"
+  y: 0.5
+  keywords:
+    - "自動化"
+    - "automation"
+    - "効率化"
+    - "仕組み化"
+
+- id: akari-18
+  theme: スプレッドシート・集計
+  original: "Lantern Boats on a Luminous Grid-16.png"
+  y: 0.5
+  keywords:
+    - "スプレッドシート"
+    - "excel"
+    - "sheets"
+    - "集計"
+    - "表"
+
+- id: akari-19
+  theme: メール対応
+  original: "Moonlit Flock of Glowing Envelopes-63.png"
+  y: 0.5
+  keywords:
+    - "メール"
+    - "email"
+    - "返信"
+    - "連絡"
+
+- id: akari-20
+  theme: スケジュール管理
+  original: "Moonlit clock of starlit paths-78.png"
+  y: 0.5
+  keywords:
+    - "スケジュール"
+    - "カレンダー"
+    - "予定"
+    - "締め切り"
+
+- id: akari-21
+  theme: 時間管理
+  original: "Starlit Hourglass on the Hill-34.png"
+  y: 0.5
+  keywords:
+    - "時間管理"
+    - "時間"
+    - "集中"
+    - "隙間時間"
+
+- id: akari-22
+  theme: タスク管理
+  original: "Leap Across the Glowing Islands-19.png"
+  y: 0.5
+  keywords:
+    - "タスク"
+    - "todo"
+    - "notion"
+    - "管理"
+
+- id: akari-23
+  theme: 習慣化
+  original: "Glowing Stones to the Dreamlit Pavilion-32.png"
+  y: 0.5
+  keywords:
+    - "習慣"
+    - "継続"
+    - "毎日"
+    - "ルーティン"
+
+- id: akari-24
+  theme: 朝活・夜の時間
+  original: "Lamp Between Dawn and Stars-64.png"
+  y: 0.5
+  keywords:
+    - "朝活"
+    - "夜"
+    - "早起き"
+    - "朝"
+
+- id: akari-25
+  theme: 単価・値付け
+  original: "Celestial Scales of Crystal and Gold-79.png"
+  y: 0.5
+  keywords:
+    - "単価"
+    - "値付け"
+    - "価格"
+    - "料金"
+    - "時給"
+
+- id: akari-26
+  theme: 見積もり
+  original: "Starlit Scroll and Lantern-31.png"
+  y: 0.5
+  keywords:
+    - "見積"
+    - "見積もり"
+    - "相場"
+
+- id: akari-27
+  theme: 案件獲得
+  original: "Star Net on the Night Sea-18.png"
+  y: 0.5
+  keywords:
+    - "案件"
+    - "受注"
+    - "獲得"
+    - "仕事探し"
+
+- id: akari-28
+  theme: クラウドソーシング
+  original: "Floating Lantern Market in the Clouds-72.png"
+  y: 0.5
+  keywords:
+    - "クラウドソーシング"
+    - "ランサーズ"
+    - "クラウドワークス"
+    - "lancers"
+    - "ココナラ"
+
+- id: akari-29
+  theme: 提案文
+  original: "Owl’s Star-Sealed Flight to the Castle-74.png"
+  y: 0.5
+  keywords:
+    - "提案"
+    - "提案文"
+    - "応募"
+    - "営業"
+
+- id: akari-30
+  theme: ポートフォリオ
+  original: "Lighting the Last Crystal Frame-75.png"
+  y: 0.5
+  keywords:
+    - "ポートフォリオ"
+    - "実績"
+    - "portfolio"
+    - "作品"
+
+- id: akari-31
+  theme: プロフィール・ブランディング
+  original: "The Dreamlight Lighthouse Over the Indigo Sea-77.png"
+  y: 0.5
+  keywords:
+    - "プロフィール"
+    - "ブランディング"
+    - "自己紹介"
+    - "肩書き"
+
+- id: akari-32
+  theme: クライアント対応
+  original: "Moonlit Conversation Across Glowing Ribbons-76.png"
+  y: 0.5
+  keywords:
+    - "顧客"
+    - "クライアント"
+    - "コミュニケーション"
+    - "やりとり"
+
+- id: akari-33
+  theme: リピート・継続
+  original: "The Everbearing Golden Tree-71.png"
+  y: 0.5
+  keywords:
+    - "リピート"
+    - "継続案件"
+    - "信頼"
+    - "長期"
+
+- id: akari-34
+  theme: 契約・トラブル回避
+  original: "Starlit Dome Shelters a Sleeping Village-61.png"
+  y: 0.5
+  keywords:
+    - "契約"
+    - "トラブル"
+    - "規約"
+    - "契約書"
+
+- id: akari-35
+  theme: 請求・入金
+  original: "Golden Glow from a Treasure Chest-69.png"
+  y: 0.5
+  keywords:
+    - "請求"
+    - "請求書"
+    - "入金"
+    - "invoice"
+    - "支払い"
+
+- id: akari-36
+  theme: 税金・確定申告
+  original: "Enchanted Abacus and Glowing Ledgers-17.png"
+  y: 0.5
+  keywords:
+    - "確定申告"
+    - "税金"
+    - "経費"
+    - "インボイス"
+
+- id: akari-37
+  theme: 会社員との両立
+  original: "Balancing Between Tower and Workshop-46.png"
+  y: 0.5
+  keywords:
+    - "会社員"
+    - "両立"
+    - "本業"
+    - "就業規則"
+
+- id: akari-38
+  theme: 独立・フリーランス
+  original: "Golden-Sailed Airship Takes Flight-29.png"
+  y: 0.5
+  keywords:
+    - "フリーランス"
+    - "独立"
+    - "個人事業主"
+    - "freelance"
+    - "開業"
+
+- id: akari-39
+  theme: ひとり起業
+  original: "Lantern Shop Above the Clouds-27.png"
+  y: 0.5
+  keywords:
+    - "起業"
+    - "ひとり起業"
+    - "スモールビジネス"
+    - "ひとり"
+
+- id: akari-40
+  theme: デジタル商品販売
+  original: "Glowing crystals drift toward distant windows-35.png"
+  y: 0.5
+  keywords:
+    - "デジタル商品"
+    - "販売"
+    - "テンプレート"
+    - "商品"
+
+- id: akari-41
+  theme: 有料記事・コンテンツ販売
+  original: "Golden-Clasped Book in a Moonlit Hall-20.png"
+  y: 0.5
+  keywords:
+    - "有料note"
+    - "有料記事"
+    - "コンテンツ販売"
+    - "メンバーシップ"
+
+- id: akari-42
+  theme: オンライン講座・教える
+  original: "Lantern Circle Beneath the Glowing Tree-23.png"
+  y: 0.5
+  keywords:
+    - "講座"
+    - "教える"
+    - "コーチング"
+    - "レッスン"
+    - "オンライン講座"
+
+- id: akari-43
+  theme: ネットショップ
+  original: "Mushroom Shop of Floating Light-38.png"
+  y: 0.5
+  keywords:
+    - "ネットショップ"
+    - "ec"
+    - "shopify"
+    - "base"
+    - "通販"
+
+- id: akari-44
+  theme: ハンドメイド・物販
+  original: "Starlit Treehouse Crafting Table-26.png"
+  y: 0.5
+  keywords:
+    - "物販"
+    - "ハンドメイド"
+    - "minne"
+    - "メルカリ"
+    - "せどり"
+
+- id: akari-45
+  theme: アフィリエイト
+  original: "Glowing Signposts Through a Magical Forest-53.png"
+  y: 0.5
+  keywords:
+    - "アフィリエイト"
+    - "affiliate"
+    - "紹介"
+    - "レビュー"
+
+- id: akari-46
+  theme: 集客・マーケティング
+  original: "Fireflies Drawn to a Glowing Flower-45.png"
+  y: 0.5
+  keywords:
+    - "マーケティング"
+    - "集客"
+    - "marketing"
+    - "宣伝"
+
+- id: akari-47
+  theme: SEO・検索
+  original: "Lantern through the midnight maze-51.png"
+  y: 0.5
+  keywords:
+    - "seo"
+    - "検索"
+    - "google検索"
+    - "キーワード"
+
+- id: akari-48
+  theme: メルマガ・ニュースレター
+  original: "Lightbird Over the Floating Mailboxes-44.png"
+  y: 0.5
+  keywords:
+    - "メルマガ"
+    - "ニュースレター"
+    - "newsletter"
+    - "配信"
+
+- id: akari-49
+  theme: リサーチ・情報収集
+  original: "Mountain Starwatcher Beneath the Constellations-49.png"
+  y: 0.5
+  keywords:
+    - "リサーチ"
+    - "情報収集"
+    - "調査"
+    - "research"
+    - "調べもの"
+
+- id: akari-50
+  theme: アイデア出し
+  original: "Blooming lights in a dream garden-33.png"
+  y: 0.5
+  keywords:
+    - "アイデア"
+    - "企画"
+    - "ブレスト"
+    - "発想"
+
+- id: akari-51
+  theme: 学び直し・スキル
+  original: "Lantern Climb Through the Stars-36.png"
+  y: 0.5
+  keywords:
+    - "学習"
+    - "スキル"
+    - "勉強"
+    - "リスキリング"
+    - "学び"
+
+- id: akari-52
+  theme: AIエージェント
+  original: "Twilight Flight of Glowing Spirit Helpers-55.png"
+  y: 0.5
+  keywords:
+    - "エージェント"
+    - "agent"
+    - "ai agent"
+    - "代行"
+
+- id: akari-53
+  theme: カスタムGPT・Gems
+  original: "Shaping a galaxy gem-56.png"
+  y: 0.5
+  keywords:
+    - "gpts"
+    - "gems"
+    - "カスタム"
+    - "マイgpt"
+
+- id: akari-54
+  theme: AIツールの選び方
+  original: "Choosing a Glowing Magical Tool-40.png"
+  y: 0.5
+  keywords:
+    - "比較"
+    - "ツール"
+    - "選び方"
+    - "おすすめ"
+
+- id: akari-55
+  theme: 料金・サブスク
+  original: "Rainbow Lanterns Over the Night Market-14.png"
+  y: 0.5
+  keywords:
+    - "サブスク"
+    - "料金プラン"
+    - "コスト"
+    - "費用"
+    - "有料プラン"
+
+- id: akari-56
+  theme: セキュリティ・情報管理
+  original: "The Luminous Key and Rune Vault-25.png"
+  y: 0.5
+  keywords:
+    - "セキュリティ"
+    - "情報漏えい"
+    - "パスワード"
+    - "security"
+    - "個人情報"
+
+- id: akari-57
+  theme: 著作権・権利
+  original: "Moonlit Archive’s Glowing Seal-37.png"
+  y: 0.5
+  keywords:
+    - "著作権"
+    - "権利"
+    - "商用利用"
+    - "ライセンス"
+
+- id: akari-58
+  theme: AIの間違い・確認
+  original: "Luminous lens reveals a hidden path-24.png"
+  y: 0.5
+  keywords:
+    - "ファクトチェック"
+    - "間違い"
+    - "ハルシネーション"
+    - "確認"
+    - "チェック"
+
+- id: akari-59
+  theme: 最新AIニュース
+  original: "Comet Over the Dreaming City-47.png"
+  y: 0.5
+  keywords:
+    - "ニュース"
+    - "発表"
+    - "リリース"
+    - "最新"
+
+- id: akari-60
+  theme: 新機能・アップデート
+  original: "The Tower’s First Glowing Door-58.png"
+  y: 0.5
+  keywords:
+    - "新機能"
+    - "アップデート"
+    - "update"
+    - "機能追加"
+
+- id: akari-61
+  theme: メンタル・燃え尽き
+  original: "Starlit hammock by glowing trees-62.png"
+  y: 0.5
+  keywords:
+    - "メンタル"
+    - "燃え尽き"
+    - "休む"
+    - "疲れ"
+    - "休息"
+
+- id: akari-62
+  theme: モチベーション
+  original: "A Phoenix Born from Flame-59.png"
+  y: 0.5
+  keywords:
+    - "モチベーション"
+    - "やる気"
+    - "前向き"
+
+- id: akari-63
+  theme: 失敗から学ぶ
+  original: "Moonlit Vase, Reborn in Gold-60.png"
+  y: 0.5
+  keywords:
+    - "失敗"
+    - "反省"
+    - "教訓"
+    - "ミス"
+
+- id: akari-64
+  theme: 目標設定
+  original: "Lanterns to the Starlit Peak-80.png"
+  y: 0.5
+  keywords:
+    - "目標"
+    - "計画"
+    - "ロードマップ"
+    - "戦略"
+
+- id: akari-65
+  theme: 収入の柱
+  original: "Prismatic Pillars Beneath the Floating Temple-57.png"
+  y: 0.5
+  keywords:
+    - "収入"
+    - "収益"
+    - "複数"
+    - "収入源"
+
+- id: akari-66
+  theme: 在宅ワーク・作業環境
+  original: "Starlit seashell reading nook-70.png"
+  y: 0.5
+  keywords:
+    - "在宅"
+    - "リモート"
+    - "作業環境"
+    - "デスク"
+    - "在宅ワーク"
+
+- id: akari-67
+  theme: スマホで副業
+  original: "Pocket Portal of Light-67.png"
+  y: 0.5
+  keywords:
+    - "スマホ"
+    - "iphone"
+    - "アプリ"
+    - "android"
+
+- id: akari-68
+  theme: 音声入力・文字起こし
+  original: "Whispers Become Light on an Open Book-68.png"
+  y: 0.5
+  keywords:
+    - "音声入力"
+    - "文字起こし"
+    - "議事録"
+    - "録音"
+
+- id: akari-69
+  theme: 要約・読書
+  original: "Giant book, glowing paper crane-30.png"
+  y: 0.5
+  keywords:
+    - "要約"
+    - "読書"
+    - "本"
+    - "まとめ"
+
+- id: akari-70
+  theme: 資料作成・スライド
+  original: "The last panel of starlight-48.png"
+  y: 0.5
+  keywords:
+    - "資料"
+    - "スライド"
+    - "プレゼン"
+    - "資料作成"
+
+- id: akari-71
+  theme: Webサイト・LP
+  original: "Hilltop House of Floating Light-66.png"
+  y: 0.5
+  keywords:
+    - "サイト"
+    - "lp"
+    - "ホームページ"
+    - "wordpress"
+    - "web"
+
+- id: akari-72
+  theme: チャットボット・自動返信
+  original: "The lanternkeeper owl-50.png"
+  y: 0.5
+  keywords:
+    - "チャットボット"
+    - "自動返信"
+    - "chatbot"
+    - "問い合わせ"
+
+- id: akari-73
+  theme: データ・分析
+  original: "Moonlit Crystal Bar Chart-65.png"
+  y: 0.5
+  keywords:
+    - "データ"
+    - "分析"
+    - "グラフ"
+    - "数字"
+
+- id: akari-74
+  theme: 外注・仕事を任せる
+  original: "Passing the Light Across the Bridge-42.png"
+  y: 0.5
+  keywords:
+    - "外注"
+    - "依頼"
+    - "任せる"
+    - "委託"
+
+- id: akari-75
+  theme: コミュニティ・仲間
+  original: "Blue-gold campfire on a floating island-43.png"
+  y: 0.5
+  keywords:
+    - "コミュニティ"
+    - "仲間"
+    - "交流"
+    - "オンラインサロン"
+
+- id: akari-76
+  theme: 家族と副業
+  original: "Dreamlight in a Sleeping Cottage-52.png"
+  y: 0.5
+  keywords:
+    - "家族"
+    - "子育て"
+    - "家事"
+    - "主婦"
+
+- id: akari-77
+  theme: 40代・50代からの挑戦
+  original: "Ancient Tree Blossoms Beneath the Stars-41.png"
+  y: 0.5
+  keywords:
+    - "40代"
+    - "50代"
+    - "シニア"
+    - "セカンドキャリア"
+    - "定年"
+
+- id: akari-78
+  theme: ショート動画
+  original: "Whirlwind of Glowing Film Frames-54.png"
+  y: 0.5
+  keywords:
+    - "ショート動画"
+    - "tiktok"
+    - "リール"
+    - "shorts"
+
+- id: akari-79
+  theme: 振り返り
+  original: "The Glowing Path Home-39.png"
+  y: 0.5
+  keywords:
+    - "振り返り"
+    - "1年"
+    - "年末"
+    - "まとめ"
+
+- id: akari-80
+  theme: 新しいスタート
+  original: "Boat of Light at Violet Dawn-73.png"
+  y: 0.5
+  keywords:
+    - "新年"
+    - "スタート"
+    - "抱負"
+    - "始める"
+    - "新しい"

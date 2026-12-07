@@ -15,11 +15,11 @@ const pick = (title, topics, used) => chooseCover(covers, { title, topics, used 
 const noSet = covers.length === 0 && "no cover set in notes/covers/ yet";
 
 test("with nothing used yet, each article gets the cover image that fits its topic", { skip: noSet }, () => {
-  assert.equal(pick("「見積もりが高い」と感じたら、金額の前に発注先へ聞きたい5つのこと", ["見積もり"]), "takumi-01");
-  assert.equal(pick("Excelの転記・集計作業を減らす最初の一歩", ["excel", "python"]), "takumi-03");
-  assert.equal(pick("PHPの脆弱性：自社サイトで今確認すべきこと", ["php", "security"]), "takumi-14");
-  assert.equal(pick("社内問い合わせをAIチャットボットで減らす", ["chatbot"]), "takumi-05");
-  assert.equal(pick("今日の雑記", []), "takumi-01", "no match: the first in the list");
+  assert.equal(pick("はじめての見積もり：時給から逆算する値付けの考え方", ["見積もり"]), "akari-26");
+  assert.equal(pick("ChatGPTで提案文を下書きするときの注意点", ["chatgpt"]), "akari-03");
+  assert.equal(pick("クラウドソーシングで最初の1件を取るまで", ["lancers"]), "akari-28");
+  assert.equal(pick("確定申告の前に、副業の経費を整理する", ["確定申告"]), "akari-36");
+  assert.equal(pick("今日の雑記", []), "akari-01", "no match: the first in the list");
 });
 
 test("every image is used once before any is used twice; among the least used, the best fit wins", () => {
@@ -46,11 +46,11 @@ test("English keywords match whole words only", () => {
   assert.equal(chooseCover(T, { title: "CI/CDのpipelineを見直す", topics: ["test"] }).id, "t", "'pipeline' is not LINE");
 });
 
-test("all 40 cover images are rendered at note's size, each with a theme and keywords", { skip: noSet }, () => {
-  assert.equal(covers.length, 40);
+test("all 80 cover images are rendered at note's size, each with a theme and keywords", { skip: noSet }, () => {
+  assert.equal(covers.length, 80);
   for (const c of covers) {
     const file = path.join(ROOT, "notes", coverPath(c));
-    assert.ok(fs.existsSync(file), `${coverPath(c)} is rendered (cropped from note-auto/note-covers-takumi)`);
+    assert.ok(fs.existsSync(file), `${coverPath(c)} is rendered (cropped from note-covers-akari/)`);
     const { width, height } = imageSize(fs.readFileSync(file));
     assert.deepEqual([width, height], [1280, 670], coverPath(c));
     assert.ok(c.theme && c.keywords.length >= 3, c.id);
