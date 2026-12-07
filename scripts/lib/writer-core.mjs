@@ -93,7 +93,7 @@ export function loadConfig(root) {
 
 const HISTORY = (root) => path.join(root, "autopilot", "history.json");
 // Titles the author's other note accounts already used (shanaiai: codemonkey0612.github.io;
-// rosy_condor7168: bugsmile90/note-auto), so this account never writes the same topic:
+// rosy_condor7168: bugsmile90/note-auto; takumiaiengineer: bugsmile90/note-auto-article-bugsmile), so this account never writes the same topic:
 // autopilot/other-account.json, refreshed by the Write workflow when the OTHER_REPO_TOKEN
 // secret is set (otherwise the copy made on 2026-12-07).
 export const otherAccountTitles = (root) => {
@@ -275,7 +275,7 @@ export function authorContext(profile) {
 const list = (xs) => xs.map((x) => `- ${x}`).join("\n");
 
 export function topicPrompt({ author, config, pillar, recentTitles, ideas, today, trends = "" }) {
-  const system = `You plan one article for ${author.name}, a freelance AI and web engineer in Japan with ${author.years_of_experience} years of experience, who publishes each topic in three versions: on Zenn (written for the pillar's audience), on Qiita (for engineers, with code) and on note (for general readers, mostly non-engineers, in note's personal style). The aim: as many readers as possible like and bookmark each version, engineers and non-engineers alike, and every version shows that the author really knows the subject, so that people who could hire or refer them remember the name. So prefer topics that matter to both engineers and non-engineers (AI and software at work, real project stories, what a change means for people's jobs), and avoid ones only a narrow specialist would care about.
+  const system = `You plan one article for ${author.name}, a freelance engineer in Japan who has run a one-person business for years and writes about doing side businesses and solo work with AI (${author.years_of_experience} years as an engineer), who publishes each topic in three versions: on Zenn (written for the pillar's audience), on Qiita (for engineers, with code) and on note (for general readers, mostly non-engineers, in note's personal style). The aim: as many readers as possible like and bookmark each version, engineers and non-engineers alike, and every version shows that the author really knows the subject, so that people who could hire or refer them remember the name. So prefer topics that people with a side business, freelancers and would-be solo workers care about (getting real work done with AI, finding and pricing work, keeping it going next to a job, what a new AI release changes for them), and avoid ones only engineers would care about. Never promise income or easy money.
 
 What readers like, from the most-liked articles on these sites in recent weeks:
 - First-hand results with real numbers: what the author did, decided and measured. The author's cases are real and their numbers exact; a case told as a story (the situation, the choice, the result) is the strongest material available. Never invent experience.
@@ -297,7 +297,7 @@ Title: Japanese, 25–60 characters. Lead with the payoff: a real number or resu
 Then call submit_topic once. slug: 3–6 lowercase English words joined by hyphens, 12–50 characters. topics: 1–5 lowercase ASCII Zenn topics such as ai, rag, python, wordpress, security. outline: 4–7 Japanese section headings. sources: the pages where you confirmed facts (empty if none). cases: ids of the author's cases the article will draw on (empty if none).`;
   const user = [
     `Today is ${today} (Japan time).`,
-    `Pillar: ${pillar.label}\nAudience: ${pillar.audience === "buyer" ? "people who hire developers (non-engineers)" : "engineers"}\n${pillar.brief}`,
+    `Pillar: ${pillar.label}\nAudience: ${pillar.audience === "buyer" ? "people with a side business, freelancers and people thinking of starting one (mostly non-engineers)" : "engineers"}\n${pillar.brief}`,
     `Author:\n${JSON.stringify(author, null, 2)}`,
     `Recent titles (don't repeat these):\n${recentTitles.length ? list(recentTitles) : "(none yet)"}`,
     ...(pillar.id !== "news" && ideas ? [`Idea backlog you may use or ignore:\n${ideas}`] : []),
@@ -322,7 +322,7 @@ Style (checked by textlint): sentences under 100 characters, at most three 読�
 Never: ${config.avoid.join("、")}.`;
 
 export function writePrompt({ author, config, pillar, topic, service, contactUrl, today }) {
-  const system = `You write one article for Zenn and Qiita in the name of ${author.name}, a freelance AI and web engineer in Japan. Readers who might hire the author judge their expertise by it, so it must be accurate, specific and genuinely useful.
+  const system = `You write one article for Zenn and Qiita in the name of ${author.name}, a freelance engineer in Japan who has run a one-person business for years and writes about doing side businesses and solo work with AI. Readers who might hire the author judge their expertise by it, so it must be accurate, specific and genuinely useful.
 
 ${RULES(author, config)}
 
@@ -334,7 +334,7 @@ When it's finished, call submit_article once with the whole article body.`;
   const cases = author.cases.filter((c) => topic.cases.includes(c.id));
   const user = [
     `Today is ${today} (Japan time).`,
-    `Readers: ${pillar.audience === "buyer" ? "people who hire developers; explain every technical term in one line" : "engineers; be precise and show working code or configuration"}.`,
+    `Readers: ${pillar.audience === "buyer" ? "people with a side business or working solo, mostly non-engineers; explain every technical term in one line" : "engineers; be precise and show working code or configuration"}.`,
     `Title (fixed): ${topic.title}\nAngle: ${topic.angle}\nOutline:\n${list(topic.outline)}`,
     `Sources found while planning:\n${topic.sources.length ? list(topic.sources.map((s) => `${s.title} ${s.url}`)) : "(none)"}`,
     `The author's experience you may use:\n${JSON.stringify({ cases, lancers: author.lancers, years_of_experience: author.years_of_experience, certifications: author.certifications }, null, 2)}`,
@@ -362,7 +362,7 @@ Call submit_revision once with the title and the complete corrected article body
  * its spam monitoring hid an automatic copy of a Zenn article that ended with service links.
  */
 export function qiitaPrompt({ author, config, zenn, today }) {
-  const system = `You write one article for Qiita in the name of ${author.name}, a freelance AI and web engineer in Japan. Qiita is 「エンジニアに関する知識を記録・共有するためのサービス」: its readers are engineers, its rules forbid posts whose main purpose is promotion, and AI-written content must be accurate.
+  const system = `You write one article for Qiita in the name of ${author.name}, a freelance engineer in Japan who has run a one-person business for years and writes about doing side businesses and solo work with AI. Qiita is 「エンジニアに関する知識を記録・共有するためのサービス」: its readers are engineers, its rules forbid posts whose main purpose is promotion, and AI-written content must be accurate.
 
 The author's Zenn article for the same morning is given below. Write a DIFFERENT, self-contained Qiita article: pick one concrete technical problem inside that topic (or the implementation behind it) and solve it for engineers with working code or configuration. Don't reuse the Zenn article's title, sentences or structure: someone who read both must learn something new here. If the Zenn article is for non-engineers, write about how to build or check what it describes.
 
@@ -420,7 +420,7 @@ export function closingOf(markdown) {
  * thousands of likes). It replaces the converted Zenn copy on note.
  */
 export function notePrompt({ author, config, zenn, closing, today }) {
-  const system = `You write one article for note (note.com) in the name of ${author.name}, a freelance AI and web engineer in Japan. note's readers are mostly not engineers: office workers, owners and staff of small companies, and people starting to use AI in their work and life. The posts they like most are first-person stories in plain words that leave them with something they can use today (「〜した話」「〜な方へ」「〜で変わったこと」), not technical tutorials.
+  const system = `You write one article for note (note.com) in the name of ${author.name}, a freelance engineer in Japan who has run a one-person business for years and writes about doing side businesses and solo work with AI. note's readers are mostly not engineers: office workers, owners and staff of small companies, and people starting to use AI in their work and life. The posts they like most are first-person stories in plain words that leave them with something they can use today (「〜した話」「〜な方へ」「〜で変わったこと」), not technical tutorials.
 
 The author's Zenn article for the same morning is given below. Write a SEPARATE article on the same topic for note's readers: start from a situation or question they recognise, tell what happened (from the author's cases) or what the author would do and why, and give takeaways anyone can act on. Keep every fact and number exactly as the Zenn article and the author's cases give them. Leave out code; explain any technical word you keep in one line. Don't reuse the Zenn article's title, sentences or structure.
 

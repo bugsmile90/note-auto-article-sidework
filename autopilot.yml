@@ -1,8 +1,10 @@
-# SECOND NOTE ACCOUNT (set up 2026-12-07): a copy of bugsmile90/note-auto (which posts to
-# note.com/rosy_condor7168) that posts to another note account: profile.yml platforms.note and
-# the NOTE_SESSION secret. Same author and topics; the writer skips every title the other
-# account already has (autopilot/other-account.json). This repo only writes articles and posts
-# them to note (one a morning). Qiita, Bluesky and the site are off; Zenn is not connected.
+# THIRD NOTE ACCOUNT (set up 2026-12-07): a copy of bugsmile90/note-auto-article-bugsmile
+# (note.com/takumiaiengineer) that posts to a third note account (profile.yml platforms.note and
+# the NOTE_SESSION secret). Same real author under the pen name 灯, but a different niche: side
+# businesses and one-person work with AI, for non-engineers. The writer skips every title the
+# other accounts already have (autopilot/other-account.json: shanaiai, rosy_condor7168 and
+# takumiaiengineer). This repo only writes articles and posts them to note (one a morning).
+# Qiita, Bluesky and the site are off; Zenn is not connected.
 #
 # The automatic writer (scripts/autowrite.mjs, run every morning by .github/workflows/write.yml).
 # For every morning (09:00 Japan time) it picks a topic, researches it, writes the article,
@@ -82,43 +84,44 @@ zenn:
                           # alone. Pages that are 403 (Zenn holds them) are never touched.
 
 # What to write about. The writer rotates through these by weight, so roughly 3 in 8 posts are
-# about small-business problems, 3 in 8 about AI and software work and 2 in 8 about recent
-# technology news. No case stories here (2026-12-07): the author's project stories belong to
-# note.com/shanaiai (codemonkey0612.github.io), so this account stays clearly different. Each morning's topic goes out on Qiita
-# (engineers, with code) and note (general readers, in note's style; note_version above), and
-# every few days on Zenn too (the article as written, for the pillar's audience), so no
-# audience is left out.
+# about getting work done with AI, 3 in 8 about starting and running a side business or solo
+# work, and 2 in 8 about recent AI news seen from a solo worker's side. All for general readers
+# (mostly non-engineers): this account stays clearly apart from takumiaiengineer (AI and web
+# development for small companies), rosy_condor7168 and shanaiai (the author's project stories).
 pillars:
-  - id: sme
+  - id: solo-ai
     weight: 3
-    label: 中小企業が抱える技術課題と、その解決策
+    label: AIでひとり仕事を回す実践
     audience: buyer
     brief: >-
-      Owners and staff of small and medium-sized Japanese companies (5–300 people) with a
-      concrete problem software or AI can solve: manual data entry and Excel, inquiries,
-      old websites, systems nobody maintains, security worries, choosing a vendor, judging an
-      estimate. Explain the problem in their words, what the options are and what they cost
-      in time and money (only figures you can source), how to start small, and what to ask a
-      developer. No jargon without a one-line explanation.
-  - id: ai-software
+      People with a side business, freelancers and solo workers who want AI (ChatGPT, Claude,
+      Gemini, image and voice tools, simple no-code automation) to take over real work: writing
+      and editing, research, proposals, client emails, design drafts, summaries, invoices and
+      admin. One concrete job per article: the steps, the prompt or setup to copy, where AI gets
+      it wrong and what to check by hand, and what it costs (official prices only). Plain words;
+      explain any technical term in one line. Current tool names, plans and features, checked
+      against official pages.
+  - id: side-biz
     weight: 3
-    label: AI・ソフトウェア開発の実践
-    audience: engineer
+    label: 副業・ひとりビジネスの始め方と続け方
+    audience: buyer
     brief: >-
-      Engineers and technical staff: hands-on, accurate pieces about building with
-      generative AI (RAG, agents, LLM APIs, evaluation), web systems, WordPress/Shopify,
-      cloud, security and maintenance. Show real code or configuration, explain trade-offs and
-      failure modes, and say what you would do in production. Use current versions and APIs,
-      checked against official documentation.
+      Starting and keeping up a side business or one-person business: choosing what to offer,
+      finding the first work (crowdsourcing such as Lancers, social media, people you know),
+      writing a proposal, pricing and estimates, talking with clients, contracts and avoiding
+      trouble, time next to a full-time job, keeping going without burning out, and when to go
+      independent. Draw on the author's own years as a freelancer (profile.yml facts and the
+      Lancers record) and on reliable public sources. Honest and practical: no income promises,
+      no get-rich-quick, no "anyone can earn X yen a month".
   - id: news
     weight: 2
-    label: 最新技術ニュースの解説
+    label: 副業目線で読むAIの最新ニュース
     audience: buyer
     brief: >-
-      One significant development from the last 14 days in AI or software (a release, an
-      official announcement, a regulation, a major security incident), found with web search
-      and taken from the primary source. Say what happened, what it means for small and
-      medium-sized companies or their developers, and what to do (or not do) now. No rumours
+      One significant development from the last 14 days in AI tools that solo workers use (a new
+      model or feature, a price or plan change, a terms or copyright change, a regulation),
+      found with web search and taken from the primary source. Say what happened, what it
+      changes for people doing side or freelance work, and what to do (or not do) now. No rumours
       or leaks; dates and names exactly as the primary source gives them.
 
 # Never write about these.
@@ -128,4 +131,6 @@ avoid:
   - 未発表の情報、噂、リーク
   - ランサーズ以外の外部との契約や連絡を促すこと（ご相談はすべてランサーズ経由）
   - 実在しない事例・顧客・数字・引用を作ること
+  - 「誰でも月◯万円」「簡単に稼げる」など収入を約束・誇張すること、情報商材やアフィリエイトへの誘導
+  - 開発会社・発注者向けの技術課題やAI・Webシステム開発の実装解説（note.com/takumiaiengineerの担当）
   - 著者の案件（cases）を主題にした実録・体験談や、案件の数字（「約70%短縮」など）を前面に出したタイトル（案件は本文で根拠として短く触れる程度まで。実録はnote.com/shanaiaiの担当）

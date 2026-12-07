@@ -55,8 +55,9 @@ jobs:
       - run: npm ci
 
       # Titles the author's other note accounts have used, so this one picks other topics:
-      # shanaiai (codemonkey0612/codemonkey0612.github.io) and rosy_condor7168 (bugsmile90/note-auto).
-      # Needs OTHER_REPO_TOKEN: a token that can read both repos' contents. Without it (or when a
+      # shanaiai (codemonkey0612/codemonkey0612.github.io), rosy_condor7168 (bugsmile90/note-auto) and
+      # takumiaiengineer (bugsmile90/note-auto-article-bugsmile).
+      # Needs OTHER_REPO_TOKEN: a token that can read all three repos' contents. Without it (or when a
       # repo can't be read) the saved list in autopilot/other-account.json is used as it is.
       - name: Get the shanaiai repo
         if: env.OTHER_REPO_TOKEN != ''
@@ -90,11 +91,27 @@ jobs:
             notes
             note-src
 
+      - name: Get the takumiaiengineer repo
+        if: env.OTHER_REPO_TOKEN != ''
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          repository: bugsmile90/note-auto-article-bugsmile
+          token: ${{ secrets.OTHER_REPO_TOKEN }}
+          path: .other/takumi
+          sparse-checkout: |
+            autopilot
+            articles
+            off-zenn
+            notes
+            note-src
+
       - name: Add the other accounts' titles
         run: |
           node scripts/other-titles.mjs \
             "shanaiai (codemonkey0612/codemonkey0612.github.io)" .other/shanaiai \
-            "rosy_condor7168 (bugsmile90/note-auto)" .other/rosy
+            "rosy_condor7168 (bugsmile90/note-auto)" .other/rosy \
+            "takumiaiengineer (bugsmile90/note-auto-article-bugsmile)" .other/takumi
           rm -rf .other
 
       - name: Write the next articles

@@ -1,7 +1,8 @@
 {
   "sources": [
     "rosy_condor7168 (bugsmile90/note-auto)",
-    "shanaiai (codemonkey0612/codemonkey0612.github.io)"
+    "shanaiai (codemonkey0612/codemonkey0612.github.io)",
+    "takumiaiengineer (bugsmile90/note-auto-article-bugsmile)"
   ],
   "titles": [
     "WordPressサイトの「誰も触れない」状態を脱する：物件検索サイトの案件経験から考える、リニューアル前の3つの確認",
@@ -98,6 +99,11 @@
     "電話と管理表をやめたら、配送状況の確認時間が約70%減った話",
     "在庫更新の8割を自動化して分かった、ネットショップ運営で一番怖いこと",
     "配送ステータス更新の二重送信と順序逆転をPostgreSQLの冪等キーで防ぐ",
-    "MySQLのSKIP LOCKEDで送信ジョブの多重実行を防ぐ：flock卒業とリース設計"
+    "MySQLのSKIP LOCKEDで送信ジョブの多重実行を防ぐ：flock卒業とリース設計",
+    "「見積もりが高い」と感じたら、金額の前に発注先へ聞きたい5つのこと",
+    "RAGの「根拠なし回答」をCIで止める：参照元の存在チェックを30行のPythonで入れる",
+    "RAGに全文検索を足す前に：日本語の語順・表記ゆれでベクトル検索が外す3パターンと対処",
+    "RAGのチャンクにメタデータを持たせて権限・鮮度で絞る：検索前フィルタの設計と落とし穴",
+    "【保存版】見積書が届いて固まった方へ。金額を見る前に発注先へ聞く5つの質問"
   ]
 }

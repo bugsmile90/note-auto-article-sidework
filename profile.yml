@@ -3,10 +3,13 @@
 # https://www.lancers.jp/profile/navi_work on 2026-11-08; update it when that changes.
 # validate refuses to publish while a TODO it needs is left.
 
-name: 匠（たくみ）
-brand: 匠｜AI・Webシステム開発
-title: フリーランスのAI・Webエンジニア
-tagline: 技術には妥協しない。仕事には誠実に。
+# THIRD NOTE ACCOUNT (2026-12-07): same real author as takumiaiengineer, under a pen name, writing
+# about side businesses and one-person work with AI. Everything below `persona` is the author's
+# real record and stays as it is: the fact-checker treats it as ground truth.
+name: 灯（あかり）
+brand: 灯｜AIでひとり仕事・副業
+title: AIで仕事を回すフリーランスエンジニア
+tagline: ひとりでも、AIとなら遠くまで。
 site_url: https://shanaiai.com/   # the hub site: GitHub Pages with a custom domain (Settings → Pages; DNS at Cloudflare)
 site_repo: codemonkey0612.github.io   # the GitHub repo that builds the site and serves Zenn's /images/ to Qiita and note
 # Earlier addresses of the site. GitHub redirects them here; links to them in older posts still count as yours.
@@ -356,6 +359,6 @@ services:
 platforms:
   zenn: takumiengineer   # https://zenn.dev/takumiengineer
   qiita: takumi_engineer # https://qiita.com/takumi_engineer
-  note: takumiaiengineer  # https://note.com/takumiaiengineer
+  note: TODO  # the new account's ID (note.com/<id>); posting stays off until it's set
   bluesky: naviwork.bsky.social # your Bluesky handle, e.g. example.bsky.social (posts are made with an App Password, never your password)
   github: codemonkey0612
