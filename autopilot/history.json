@@ -108,5 +108,14 @@
       "web_search_requests": 1
     },
     "cost_usd": 0.19
+  },
+  {
+    "date": "2026-12-08 13:02",
+    "slug": "ai-invoice-draft-check-freelance",
+    "title": "請求書の下書きと送付前チェックをAIに任せる：副業の経理で自分が見る5か所",
+    "file": "off-zenn/ai-invoice-draft-check-freelance.md",
+    "written_at": "2026-12-08T06:26:36.938Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
