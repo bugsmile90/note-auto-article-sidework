@@ -582,8 +582,17 @@ export function textlintErrors(root, file) {
   } catch {
     throw new WriterError(`textlint did not run: ${(r.stderr || r.stdout).slice(0, 300)}`);
   }
-  return results.flatMap((f) => f.messages.filter((m) => m.severity === 2).map((m) => `textlint (line ${m.line}): ${m.message}`));
+  return results.flatMap((f) => {
+    const lines = fs.existsSync(f.filePath) ? fs.readFileSync(f.filePath, "utf8").split("\n") : [];
+    return f.messages.filter((m) => m.severity === 2 && !boxMarkerPeriod(m, lines)).map((m) => `textlint (line ${m.line}): ${m.message}`);
+  });
 }
+
+/**
+ * textlint reads the closing ::: of a Zenn box (:::message … :::) as the end of the sentence
+ * before it and asks for a 「。」 there: a false alarm, so that one error on a ::: line is dropped.
+ */
+export const boxMarkerPeriod = (m, lines) => /ja-no-mixed-period/.test(m.ruleId ?? "") && /^\s*:::/.test(lines[m.line - 1] ?? "");
 
 // ---------- the pipeline ----------
 
