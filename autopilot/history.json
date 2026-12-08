@@ -117,5 +117,47 @@
     "written_at": "2026-12-08T06:26:36.938Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-09 09:00",
+    "pillar": "side-biz",
+    "written_at": "2026-12-08T19:30:30.125Z",
+    "zenn": true,
+    "slug": "side-business-pricing-hourly-estimate",
+    "title": "副業の見積もりは「時給から逆算」で決める：はじめての値付けで私が確認する5つのこと",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/side-business-pricing-hourly-estimate.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 8507,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 69815,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.26
+  },
+  {
+    "date": "2026-12-10 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-08T19:30:30.125Z",
+    "zenn": false,
+    "slug": "ai-tool-terms-change-side-business-checklist",
+    "title": "AIツールの料金・規約改定ニュースを見たら、副業でまず確認する5つのこと",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "off-zenn/ai-tool-terms-change-side-business-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 44,
+      "output_tokens": 15217,
+      "cache_read_input_tokens": 131486,
+      "cache_creation_input_tokens": 101650,
+      "web_search_requests": 12
+    },
+    "cost_usd": 0.55
   }
 ]
