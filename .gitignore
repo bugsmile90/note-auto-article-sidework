@@ -13,3 +13,6 @@ factcheck-report.*
 
 # Cover prompts and the original ChatGPT images (only the cropped notes/covers/ go to GitHub)
 /note-covers-akari/
+
+# Log of the crontab lines that start the GitHub runs
+/.cron.log
