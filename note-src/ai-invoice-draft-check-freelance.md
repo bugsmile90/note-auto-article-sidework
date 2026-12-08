@@ -7,7 +7,7 @@ hashtags:
   - 請求書
   - 業務効率化
 zenn: articles/ai-invoice-draft-check-freelance.md
-published_at: 2026-12-10 09:00
+published_at: 2026-12-08 13:02
 ---
 
 月末が近づくと、請求書の作成が気重になる。副業やひとり仕事では、そう感じる方も多いのではないでしょうか。
