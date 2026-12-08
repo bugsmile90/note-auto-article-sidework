@@ -76,6 +76,8 @@ test("profile TODOs block publishing", () => {
 });
 
 test("leftover placeholders block publishing, warn in drafts", () => {
+  const template = ["プロンプト:", "", "```", "【募集文】", "（ここに募集文を貼る）", "```", ""].join("\n");
+  assert.doesNotMatch(validateArticle(note({}, template + cta), profile).errors.join(), /placeholder/, "a blank in a template to copy is fine");
   assert.match(validateArticle(note({}, `TODO: 書く${cta}`), profile).errors.join(), /placeholder/);
   assert.match(validateArticle(note({ status: "draft" }, "TODO"), profile).warnings.join(), /placeholder/);
 });

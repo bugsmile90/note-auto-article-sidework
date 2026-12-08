@@ -87,8 +87,9 @@ export function validateArticle(article, profile) {
   else if (article.platform === "note") checkNote(article, out);
   else out.error("not in articles/ (Zenn), public/ (Qiita) or notes/ (note)");
 
-  // Leftover placeholders.
-  const placeholder = body.match(/\bTODO\b|（[^）]*ここに[^）]*）|{{[A-Z_]+}}/);
+  // Leftover placeholders. Inside code blocks they're part of a template the reader fills in
+  // (「（ここに募集文を貼る）」 in a prompt to copy), so only the text outside them counts.
+  const placeholder = body.replace(/^(`{3,}|~{3,})[^\n]*\n[\s\S]*?^\1[ \t]*$/gm, "").match(/\bTODO\b|（[^）]*ここに[^）]*）|{{[A-Z_]+}}/);
   if (placeholder) (ready ? out.error : out.warn)(`placeholder left in body: "${placeholder[0]}"`);
 
   const allLinks = links(body);

@@ -12,7 +12,8 @@
       "ja-no-mixed-period": { "allowPeriodMarks": ["！", "？", "…", "：", "）", "」"], "allowEmojiAtEnd": true },
       "arabic-kanji-numbers": false,
       "no-exclamation-question-mark": false,
-      "ja-no-weak-phrase": false
+      "ja-no-weak-phrase": false,
+      "no-mix-dearu-desumasu": { "preferInHeader": "", "preferInBody": "ですます", "preferInList": "", "strict": false }
     },
     "prh": {
       "rulePaths": ["./prh.yml"]
