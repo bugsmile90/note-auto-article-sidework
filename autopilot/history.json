@@ -189,5 +189,14 @@
       "web_search_requests": 4
     },
     "cost_usd": 0.26
+  },
+  {
+    "date": "2026-12-11 09:00",
+    "slug": "ai-deliverables-rights-checklist",
+    "title": "AIで作った文章・画像を納品する前に、自分で確かめたい権利まわりの5か所",
+    "file": "off-zenn/ai-deliverables-rights-checklist.md",
+    "written_at": "2026-12-09T05:49:24.087Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
