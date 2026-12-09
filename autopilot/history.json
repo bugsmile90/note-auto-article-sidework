@@ -159,5 +159,35 @@
       "web_search_requests": 12
     },
     "cost_usd": 0.55
+  },
+  {
+    "date": "2026-12-09 09:00",
+    "slug": "side-business-pricing-hourly-estimate",
+    "title": "副業の見積もりは「時給から逆算」で決める：はじめての値付けで私が確認する5つのこと",
+    "file": "off-zenn/side-business-pricing-hourly-estimate.md",
+    "written_at": "2026-12-09T04:06:45.958Z",
+    "status": "zenn refused",
+    "cost_usd": 0
+  },
+  {
+    "date": "2026-12-11 09:00",
+    "pillar": "solo-ai",
+    "written_at": "2026-12-09T04:06:45.958Z",
+    "zenn": true,
+    "slug": "ai-deliverables-rights-checklist",
+    "title": "AIで作った文章・画像を納品する前に、自分で確かめたい権利まわりの5か所",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/ai-deliverables-rights-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 7430,
+      "cache_read_input_tokens": 99768,
+      "cache_creation_input_tokens": 50938,
+      "web_search_requests": 4
+    },
+    "cost_usd": 0.26
   }
 ]
