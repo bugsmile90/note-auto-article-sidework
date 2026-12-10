@@ -198,5 +198,26 @@
     "written_at": "2026-12-09T05:49:24.087Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-12 09:00",
+    "pillar": "side-biz",
+    "written_at": "2026-12-10T08:17:01.322Z",
+    "zenn": true,
+    "slug": "side-business-weekly-time-budget",
+    "title": "平日夜2時間で副業は続くのか：最初の1件の前に私が決める「週の時間枠」と「断る基準」",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/side-business-weekly-time-budget.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 11279,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 72230,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.29
   }
 ]
