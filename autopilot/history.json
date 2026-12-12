@@ -258,5 +258,26 @@
     "written_at": "2026-12-11T10:55:18.282Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-14 09:00",
+    "pillar": "solo-ai",
+    "written_at": "2026-12-12T10:06:54.720Z",
+    "zenn": true,
+    "slug": "ai-meeting-notes-todo-solo-work",
+    "title": "議事録・打ち合わせメモをAIで整える：副業の「議事録→やること一覧」手順と確認3か所",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/ai-meeting-notes-todo-solo-work.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 14691,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 98236,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.39
   }
 ]

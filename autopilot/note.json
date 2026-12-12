@@ -106,5 +106,23 @@
       "web_search_requests": 3
     },
     "cost_usd": 0.28
+  },
+  {
+    "date": "2026-12-14 09:00",
+    "zenn": "articles/ai-meeting-notes-todo-solo-work.md",
+    "written_at": "2026-12-12T10:06:54.720Z",
+    "title": "【コピペOK】打ち合わせ後の議事録を30分目標で。AIに任せる所と自分で見る3か所",
+    "file": "note-src/ai-meeting-notes-todo-solo-work.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6908,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 55757,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.21
   }
 ]
