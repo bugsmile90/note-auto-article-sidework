@@ -279,5 +279,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.39
+  },
+  {
+    "date": "2026-12-14 09:00",
+    "slug": "ai-meeting-notes-todo-solo-work",
+    "title": "議事録・打ち合わせメモをAIで整える：副業の「議事録→やること一覧」手順と確認3か所",
+    "file": "off-zenn/ai-meeting-notes-todo-solo-work.md",
+    "written_at": "2026-12-12T11:09:17.411Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
