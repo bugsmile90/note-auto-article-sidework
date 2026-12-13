@@ -309,5 +309,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.26
+  },
+  {
+    "date": "2026-12-15 09:00",
+    "slug": "price-compare-freelance-response",
+    "title": "「他社はもっと安い」と言われたとき、値下げの前に私が確認する4つのこと",
+    "file": "off-zenn/price-compare-freelance-response.md",
+    "written_at": "2026-12-13T09:08:11.143Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
