@@ -360,5 +360,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.38
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "slug": "side-biz-year-end-receipts-ai",
+    "title": "年末の請求・確定申告前に、領収書と経費メモをAIで整える：副業の「月次の片付け」手順と確認4か所",
+    "file": "off-zenn/side-biz-year-end-receipts-ai.md",
+    "written_at": "2026-12-24T19:30:29.115Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
