@@ -369,5 +369,26 @@
     "written_at": "2026-12-24T19:30:29.115Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-27 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-24T23:26:58.861Z",
+    "zenn": true,
+    "slug": "ai-tool-subscription-year-end-review",
+    "title": "年末にAIツールの月額を棚卸し：副業で「来年も払う」か決める3つの基準",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/ai-tool-subscription-year-end-review.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 15263,
+      "cache_read_input_tokens": 84099,
+      "cache_creation_input_tokens": 100744,
+      "web_search_requests": 8
+    },
+    "cost_usd": 0.5
   }
 ]
