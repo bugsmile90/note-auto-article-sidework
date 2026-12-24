@@ -142,5 +142,41 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "zenn": "articles/side-biz-year-end-receipts-ai.md",
+    "written_at": "2026-12-24T03:13:13.429Z",
+    "title": "年末の領収書の山、AIに「清書」だけ頼んでみませんか",
+    "file": "note-src/side-biz-year-end-receipts-ai.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6086,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 55379,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-26 09:00",
+    "zenn": "off-zenn/side-business-decline-criteria.md",
+    "written_at": "2026-12-24T03:13:13.429Z",
+    "title": "【保存版】副業の最初の1件の前に「断る線」を3つ決めておく話",
+    "file": "note-src/side-business-decline-criteria.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 8,
+      "output_tokens": 3254,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 30305,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.11
   }
 ]

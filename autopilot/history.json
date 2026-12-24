@@ -318,5 +318,47 @@
     "written_at": "2026-12-13T09:08:11.143Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "pillar": "solo-ai",
+    "written_at": "2026-12-24T03:13:13.429Z",
+    "zenn": true,
+    "slug": "side-biz-year-end-receipts-ai",
+    "title": "年末の請求・確定申告前に、領収書と経費メモをAIで整える：副業の「月次の片付け」手順と確認4か所",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/side-biz-year-end-receipts-ai.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 16761,
+      "cache_read_input_tokens": 41001,
+      "cache_creation_input_tokens": 105412,
+      "web_search_requests": 4
+    },
+    "cost_usd": 0.48
+  },
+  {
+    "date": "2026-12-26 09:00",
+    "pillar": "side-biz",
+    "written_at": "2026-12-24T03:13:13.429Z",
+    "zenn": false,
+    "slug": "side-business-decline-criteria",
+    "title": "副業の「最初の1件」前に決める、断る基準3つ：納期・単価・連絡頻度で私が線を引く理由",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/side-business-decline-criteria.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 13996,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 96665,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.38
   }
 ]
