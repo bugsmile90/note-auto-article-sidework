@@ -390,5 +390,14 @@
       "web_search_requests": 8
     },
     "cost_usd": 0.5
+  },
+  {
+    "date": "2026-12-27 09:00",
+    "slug": "ai-tool-subscription-year-end-review",
+    "title": "年末にAIツールの月額を棚卸し：副業で「来年も払う」か決める3つの基準",
+    "file": "off-zenn/ai-tool-subscription-year-end-review.md",
+    "written_at": "2026-12-25T01:21:44.444Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
