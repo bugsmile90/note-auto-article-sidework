@@ -429,5 +429,28 @@
     "written_at": "2026-12-26T01:12:30.125Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-29 09:00",
+    "pillar": "side-biz",
+    "written_at": "2026-12-26T23:39:07.463Z",
+    "zenn": false,
+    "slug": "side-business-year-end-review",
+    "title": "年末に副業の1年を振り返る：来年も続けるか、私が見る5つの項目",
+    "service": "ai-consulting",
+    "status": "failed",
+    "problems": [
+      "fact-check (statistic, unsupported): 「年始は新しい案件や契約が動きやすい時期です。」 — 出典のない一般論で、裏付けとなるデータは確認できません。 Fix: 「年始は新しい案件が動きやすいと感じる人もいます」と弱めるか、根拠を示してください。"
+    ],
+    "file": "off-zenn/side-business-year-end-review.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 12840,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 95445,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.37
   }
 ]
