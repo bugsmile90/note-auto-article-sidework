@@ -420,5 +420,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.38
+  },
+  {
+    "date": "2026-12-28 09:00",
+    "slug": "ai-document-number-date-check",
+    "title": "AIで作った資料を送る前に、一人で仕事をしている私が必ず自分で見る「数字と日付」の5チェック",
+    "file": "off-zenn/ai-document-number-date-check.md",
+    "written_at": "2026-12-26T01:12:30.125Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
