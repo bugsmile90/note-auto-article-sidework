@@ -482,5 +482,26 @@
     "written_at": "2026-12-27T19:30:56.856Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-30 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-27T23:48:21.322Z",
+    "zenn": true,
+    "slug": "muse-glimmer-local-ai-side-business",
+    "title": "MetaのローカルAI「Muse Glimmer 1.5」公開：副業で客先データを扱う人が先に確認すること",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 5,
+    "file": "articles/muse-glimmer-local-ai-side-business.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 40,
+      "output_tokens": 10611,
+      "cache_read_input_tokens": 245730,
+      "cache_creation_input_tokens": 61135,
+      "web_search_requests": 16
+    },
+    "cost_usd": 0.47
   }
 ]

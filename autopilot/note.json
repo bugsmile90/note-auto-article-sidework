@@ -232,5 +232,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.19
+  },
+  {
+    "date": "2026-12-30 09:00",
+    "zenn": "articles/muse-glimmer-local-ai-side-business.md",
+    "written_at": "2026-12-27T23:48:21.322Z",
+    "title": "客先の資料をAIに入れていいか迷う方へ：ローカルAIの前に確認したい4つのこと",
+    "file": "note-src/muse-glimmer-local-ai-side-business.md",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 9459,
+      "cache_read_input_tokens": 153077,
+      "cache_creation_input_tokens": 65372,
+      "web_search_requests": 10
+    },
+    "cost_usd": 0.39
   }
 ]
