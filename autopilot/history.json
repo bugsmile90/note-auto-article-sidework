@@ -542,5 +542,26 @@
     "written_at": "2026-12-29T03:43:15.876Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2027-01-01 09:00",
+    "pillar": "side-biz",
+    "written_at": "2026-12-30T00:33:56.312Z",
+    "zenn": true,
+    "slug": "side-business-scope-confirmation-checklist",
+    "title": "副業の「契約書がない」不安を減らす：依頼を受ける前に私が文面で確認する5つのこと",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/side-business-scope-confirmation-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 11474,
+      "cache_read_input_tokens": 84355,
+      "cache_creation_input_tokens": 78304,
+      "web_search_requests": 2
+    },
+    "cost_usd": 0.35
   }
 ]
