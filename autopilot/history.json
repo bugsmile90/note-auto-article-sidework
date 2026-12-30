@@ -563,5 +563,14 @@
       "web_search_requests": 2
     },
     "cost_usd": 0.35
+  },
+  {
+    "date": "2027-01-01 09:00",
+    "slug": "side-business-scope-confirmation-checklist",
+    "title": "副業の「契約書がない」不安を減らす：依頼を受ける前に私が文面で確認する5つのこと",
+    "file": "off-zenn/side-business-scope-confirmation-checklist.md",
+    "written_at": "2026-12-30T01:53:06.208Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
