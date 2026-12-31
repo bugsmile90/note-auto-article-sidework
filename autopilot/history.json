@@ -572,5 +572,26 @@
     "written_at": "2026-12-30T01:53:06.208Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2027-01-02 09:00",
+    "pillar": "solo-ai",
+    "written_at": "2026-12-31T00:27:07.023Z",
+    "zenn": true,
+    "slug": "ai-followup-email-side-business",
+    "title": "副業の「お礼・催促メール」をAIに下書きさせる：送る前に私が必ず直す4か所",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/ai-followup-email-side-business.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 9060,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 70855,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.27
   }
 ]
