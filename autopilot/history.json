@@ -593,5 +593,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.27
+  },
+  {
+    "date": "2027-01-02 09:00",
+    "slug": "ai-followup-email-side-business",
+    "title": "副業の「お礼・催促メール」をAIに下書きさせる：送る前に私が必ず直す4か所",
+    "file": "off-zenn/ai-followup-email-side-business.md",
+    "written_at": "2026-12-31T01:43:56.801Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
