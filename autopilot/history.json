@@ -602,5 +602,26 @@
     "written_at": "2026-12-31T01:43:56.801Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2027-01-03 09:00",
+    "pillar": "solo-ai",
+    "written_at": "2027-01-01T00:26:53.005Z",
+    "zenn": true,
+    "slug": "ai-quote-draft-check-five",
+    "title": "AIに下書きさせた見積書を送る前に、一人仕事の私が自分で直す5か所",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/ai-quote-draft-check-five.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 12782,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 71153,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.31
   }
 ]
