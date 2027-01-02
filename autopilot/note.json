@@ -322,5 +322,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.21
+  },
+  {
+    "date": "2027-01-04 09:00",
+    "zenn": "articles/side-biz-deadline-buffer-estimate.md",
+    "written_at": "2027-01-02T00:40:39.131Z",
+    "title": "【コピペOK】副業の「納期」で焦らないために、見積もりの時点で書いておく3行",
+    "file": "note-src/side-biz-deadline-buffer-estimate.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 8,
+      "output_tokens": 3326,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 30678,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.11
   }
 ]
