@@ -653,5 +653,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.38
+  },
+  {
+    "date": "2027-01-04 09:00",
+    "slug": "side-biz-deadline-buffer-estimate",
+    "title": "副業の「納期」を守るために、私が見積もりの段階で入れておく3つの余白",
+    "file": "off-zenn/side-biz-deadline-buffer-estimate.md",
+    "written_at": "2027-01-02T01:59:22.648Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
